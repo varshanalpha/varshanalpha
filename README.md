@@ -90,21 +90,21 @@ My technical interests span frontend and backend engineering, artificial intelli
 
 <div align="center">
 
-<sub>THINGS I'VE DESIGNED · ENGINEERED · BUILT</sub>
+### THINGS I'VE DESIGNED · ENGINEERED · BUILT
 
 </div>
 
-<br/>
+<br/><br/>
 
-## 🌳 01 / FOREST IQ
+# 🌳 01 / FOREST IQ
 
-**AI-POWERED FOREST INTELLIGENCE PLATFORM**
+## AI-POWERED FOREST INTELLIGENCE PLATFORM
 
 An intelligent geospatial platform designed to monitor forests, estimate biomass, assess carbon stocks and analyze environmental changes using satellite imagery.
 
 <br/>
 
-**✦ KEY FEATURES**
+## ✦ KEY FEATURES
 
 - Satellite imagery integration using Sentinel-2.
 - Forest-region visualization and geospatial analysis.
@@ -114,31 +114,31 @@ An intelligent geospatial platform designed to monitor forests, estimate biomass
 
 <br/>
 
-**⚙️ TECHNOLOGY STACK**
+## ⚙️ TECHNOLOGY STACK
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-4169E1?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge)
 
-<br/><br/>
+<br/><br/><br/>
 
 ---
 
-<br/>
+<br/><br/>
 
-## 🎮 02 / OLIVEAL GAMING ZONE
+# 🎮 02 / OLIVEAL GAMING ZONE
 
-**FULL STACK GAMING ZONE BOOKING PLATFORM**
+## FULL STACK GAMING ZONE BOOKING PLATFORM
 
 A gaming-zone booking application developed to simplify gaming station reservations, slot management and booking verification through an interactive web interface.
 
 <br/>
 
-**✦ KEY FEATURES**
+## ✦ KEY FEATURES
 
 - Dynamic slot reservations and availability validation.
 - Gaming station selection.
@@ -149,30 +149,30 @@ A gaming-zone booking application developed to simplify gaming station reservati
 
 <br/>
 
-**⚙️ TECHNOLOGY STACK**
+## ⚙️ TECHNOLOGY STACK
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge)
 
-<br/><br/>
+<br/><br/><br/>
 
 ---
 
-<br/>
+<br/><br/>
 
-## 🧵 03 / SRI VINAYAGA TEXTILES
+# 🧵 03 / SRI VINAYAGA TEXTILES
 
-**BUSINESS WEBSITE & CUSTOMER ENQUIRY PLATFORM**
+## BUSINESS WEBSITE & CUSTOMER ENQUIRY PLATFORM
 
 A modern business website developed to showcase textile collections, communicate brand information and provide customers with an interactive enquiry experience.
 
 <br/>
 
-**✦ KEY FEATURES**
+## ✦ KEY FEATURES
 
 - Responsive business website.
 - Interactive textile collection presentation.
@@ -183,6 +183,25 @@ A modern business website developed to showcase textile collections, communicate
 
 <br/>
 
+## ⚙️ TECHNOLOGY STACK
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+
+<br/><br/>
+
+---
+
+<div align="center">
+
+### THREE PROJECTS · THREE PROBLEM SPACES · ONE ENGINEERING MINDSET
+
+</div>
 **⚙️ TECHNOLOGY STACK**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
