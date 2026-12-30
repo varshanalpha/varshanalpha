@@ -14,10 +14,16 @@
 
 <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/r-varshan-46aa40373/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/varshanalpha)
 
 <br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=varshanalpha&label=PROFILE+VIEWS&color=8B5CF6&style=flat-square)
+
+</div>
+
+---
 
 <!-- ABOUT ME -->
 <h2>✨ ABOUT ME</h2>
@@ -289,20 +295,13 @@ English · Tamil · Telugu · Hindi
 
 <!-- FOOTER -->
 
+<!-- THANK YOU ANIMATION -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:8B5CF6&height=180&section=footer&text=THANKS%20FOR%20VISITING&fontSize=30&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn" alt="Thanks for visiting"/>
-
-<br/>
-
-### ✨ BUILDING. LEARNING. INNOVATING.
-
-*Turning ideas into impactful solutions through technology.*
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/LET'S_CONNECT-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/varshanalpha)
-
-**Made with curiosity and code.**
+  <img
+    src="./assets/thanks-for-visiting.gif"
+    alt="Thanks for visiting"
+    width="100%"
+  />
 
 </div>
