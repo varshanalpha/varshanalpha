@@ -1,29 +1,32 @@
- <div align="center">
 
-<!-- CUSTOM PIXEL ART BANNER -->
+<div align="center">
 
+<!-- ANIMATED BANNER -->
 <img src="./assets/varshan-banner-16x9.gif" width="100%" alt="Varshan R - Full Stack Developer and AI ML Enthusiast"/>
 
 <br/>
 
-<!-- ANIMATED TYPING INTRODUCTION -->
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=C084FC&center=true&vCenter=true&width=750&height=55&lines=Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Intelligent+Applications;Frontend+%26+Backend+Engineer;Turning+Ideas+Into+Reality" alt="Typing SVG"/>
+<!-- ANIMATED INTRODUCTION -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=C084FC&center=true&vCenter=true&width=850&height=60&lines=Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Frontend+%26+Backend+Engineer;Building+Intelligent+Applications;Turning+Ideas+Into+Reality" alt="Animated Introduction"/>
 
 <br/>
 
 **Engineering ideas into intelligent and scalable digital experiences.**
 
-<br/>
+<br/><br/>
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 [![GitHub](https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/varshanalpha)
 
 <br/>
 
+![Profile Views](https://komarev.com/ghpvc/?username=varshanalpha&label=PROFILE+VIEWS&color=8B5CF6&style=flat-square)
+
+</div>
+
 ---
 
-# ✦ ABOUT ME
+# ✨ ABOUT ME
 
 I'm **Varshan R**, a Computer Science and Engineering undergraduate specializing in Artificial Intelligence and Machine Learning at Rathinam Technical Campus. I'm a Full Stack Developer and AI/ML enthusiast with hands-on experience in building responsive web applications, developing RESTful APIs, designing database-driven systems, and integrating modern technologies into scalable software solutions.
 
@@ -31,54 +34,57 @@ My technical interests span frontend and backend engineering, artificial intelli
 
 ---
 
-# ⚡ TECH STACK
+# 💻 TECH STACK
 
-### 01 / Programming Languages
+<div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+### TECHNOLOGIES · FRAMEWORKS · TOOLS
 
-### 02 / Interface Engineering
+<br/>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+<!-- TECHNOLOGY LOGO GRID -->
 
-### 03 / Server-Side Engineering
+<img src="https://skillicons.dev/icons?i=c,java,python,js,html,css,react,nodejs,express,fastapi,mongodb,postgres,supabase,git,github,docker,vite,tailwind,threejs,figma,postman,vscode,vercel,linux&perline=12&theme=dark" width="100%" />
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-6DB33F?style=for-the-badge&logo=postman&logoColor=white)
-![Supabase Edge Functions](https://img.shields.io/badge/Edge_Functions-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+<br/><br/>
 
-### 04 / Data Storage & Management
+<!-- FRONTEND TECHNOLOGIES -->
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+<img src="https://img.shields.io/badge/REACT-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/REACT_ROUTER-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white"/>
+<img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black"/>
+<img src="https://img.shields.io/badge/THREE.JS-000000?style=for-the-badge&logo=threedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/FRAMER_MOTION-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
 
-### 05 / Geospatial Technologies
+<br/><br/>
 
-![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge&logo=googleearthengine&logoColor=white)
-![MapLibre](https://img.shields.io/badge/MapLibre_GL_JS-396CB2?style=for-the-badge&logo=maplibre&logoColor=white)
-![Sentinel-2](https://img.shields.io/badge/Sentinel--2-2674B8?style=for-the-badge)
+<!-- BACKEND & DATABASE -->
 
-### 06 / Tools & DevOps
+<img src="https://img.shields.io/badge/NODEMON-76D04B?style=for-the-badge&logo=nodemon&logoColor=black"/>
+<img src="https://img.shields.io/badge/EXPRESS.JS-FFFFFF?style=for-the-badge&logo=express&logoColor=black"/>
+<img src="https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/POSTGIS-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/RESEND-000000?style=for-the-badge&logo=resend&logoColor=white"/>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)
+<br/><br/>
+
+<!-- AI & GEOSPATIAL -->
+
+<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/GOOGLE_EARTH_ENGINE-4285F4?style=for-the-badge&logo=googleearthengine&logoColor=white"/>
+<img src="https://img.shields.io/badge/SENTINEL--2-2674B8?style=for-the-badge"/>
+
+<br/><br/>
+
+<!-- DEVELOPMENT TOOLS -->
+
+<img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+
+</div>
 
 ---
 
@@ -100,17 +106,18 @@ An intelligent geospatial platform designed to monitor forests, estimate biomass
 
 <br/>
 
-## ✦ KEY FEATURES
+### ✦ KEY FEATURES
 
 - Satellite imagery integration using Sentinel-2.
 - Forest-region visualization and geospatial analysis.
 - Biomass estimation workflows.
 - Carbon stock assessment.
 - Machine learning-driven environmental monitoring.
+- Integration with Google Earth Engine for satellite data processing.
 
 <br/>
 
-## ⚙️ TECHNOLOGY STACK
+### ⚙️ TECHNOLOGY STACK
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -120,7 +127,7 @@ An intelligent geospatial platform designed to monitor forests, estimate biomass
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge)
 
-<br/><br/><br/>
+<br/>
 
 ---
 
@@ -134,7 +141,7 @@ A gaming-zone booking application developed to simplify gaming station reservati
 
 <br/>
 
-## ✦ KEY FEATURES
+### ✦ KEY FEATURES
 
 - Dynamic slot reservations and availability validation.
 - Gaming station selection.
@@ -145,7 +152,7 @@ A gaming-zone booking application developed to simplify gaming station reservati
 
 <br/>
 
-## ⚙️ TECHNOLOGY STACK
+### ⚙️ TECHNOLOGY STACK
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -154,11 +161,11 @@ A gaming-zone booking application developed to simplify gaming station reservati
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge)
 
-
+<br/>
 
 ---
 
-<br/>
+<br/><br/>
 
 # 🧵 03 / SRI VINAYAGA TEXTILES
 
@@ -168,7 +175,7 @@ A modern business website developed to showcase textile collections, communicate
 
 <br/>
 
-## ✦ KEY FEATURES
+### ✦ KEY FEATURES
 
 - Responsive business website.
 - Interactive textile collection presentation.
@@ -176,38 +183,41 @@ A modern business website developed to showcase textile collections, communicate
 - Serverless customer enquiry workflow.
 - Supabase Edge Functions integration.
 - Email communication through Resend API.
+- Modern interface with interactive animations.
 
 <br/>
 
+### ⚙️ TECHNOLOGY STACK
 
-
----
-
-**⚙️ TECHNOLOGY STACK**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
 
 <br/>
 
 ---
 
+<div align="center">
+
+### THREE PROJECTS · THREE PROBLEM SPACES · ONE ENGINEERING MINDSET
+
+</div>
+
+---
 
 # 💼 PROFESSIONAL EXPERIENCE
 
-### Full Stack Engineer — Thiranex
+## Full Stack Engineer — Thiranex
 
 **September 2026 – October 2026**
 
 - Contributed to full-stack application development using React.js, JavaScript, Node.js and Express.js.
-- Developed and integrated RESTful APIs.
-- Worked on frontend-backend integration and database workflows.
-- Contributed to application debugging and development.
+- Developed and integrated RESTful APIs connecting frontend applications with backend and database systems.
+- Worked on application workflows, debugging and database integration.
 - Utilized Docker-based development environments.
 
 ---
@@ -220,11 +230,15 @@ A modern business website developed to showcase textile collections, communicate
 
 2025 – 2029 | **CGPA: 9.88 / 10**
 
+<br/>
+
 ### Higher Secondary Education (12th Grade)
 
 **Resonance Junior College, Vijayawada**
 
 **96%**
+
+<br/>
 
 ### Secondary Education (10th Grade)
 
@@ -236,13 +250,15 @@ A modern business website developed to showcase textile collections, communicate
 
 # 🏆 CERTIFICATIONS & RECOGNITION
 
-**Cambridge English – Linguaskill Business**
+### Linguaskill Business – Cambridge English
 
-- CEFR Level: B2 (Upper-Intermediate).
+- CEFR B2 (Upper-Intermediate).
 - Average Score: 161.
 - November 2026.
 
-**Exceptional Learner Recognition – Rathinam Technical Campus**
+<br/>
+
+### Exceptional Learner Recognition – Rathinam Technical Campus
 
 - Recognized for performance in C Programming and Java Programming.
 
@@ -254,13 +270,19 @@ English · Tamil · Telugu · Hindi
 
 ---
 
+<!-- FOOTER -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:8B5CF6&height=180&section=footer&text=THANKS%20FOR%20VISITING&fontSize=30&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:8B5CF6&height=180&section=footer&text=THANKS%20FOR%20VISITING&fontSize=30&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn" alt="Thanks for visiting"/>
+
+<br/>
 
 ### ✨ BUILDING. LEARNING. INNOVATING.
 
 *Turning ideas into impactful solutions through technology.*
+
+<br/>
 
 [![GitHub](https://img.shields.io/badge/LET'S_CONNECT-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/varshanalpha)
 
