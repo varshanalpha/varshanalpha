@@ -190,7 +190,7 @@ A gaming-zone booking application developed to simplify gaming station reservati
 
 # 🧵 03 / SRI VINAYAGA TEXTILES
 
-## BUSINESS WEBSITE & CUSTOMER ENQUIRY PLATFORM
+## BUSINESS WEBSITE
 
 A modern business website developed to showcase textile collections, communicate brand information and provide customers with an interactive enquiry experience.
 
