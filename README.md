@@ -94,25 +94,27 @@ My technical interests span frontend and backend engineering, artificial intelli
 
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<br/>
 
-<h3>01 / 🌳 FOREST IQ</h3>
+## 🌳 01 / FOREST IQ
 
-**AI-POWERED FOREST INTELLIGENCE**
+**AI-POWERED FOREST INTELLIGENCE PLATFORM**
 
 An intelligent geospatial platform designed to monitor forests, estimate biomass, assess carbon stocks and analyze environmental changes using satellite imagery.
 
-**CORE CAPABILITIES**
+<br/>
 
-- Satellite imagery integration.
-- Forest-region visualization.
+**✦ KEY FEATURES**
+
+- Satellite imagery integration using Sentinel-2.
+- Forest-region visualization and geospatial analysis.
 - Biomass estimation workflows.
 - Carbon stock assessment.
-- Geospatial data processing.
+- Machine learning-driven environmental monitoring.
 
-**TECHNOLOGIES**
+<br/>
+
+**⚙️ TECHNOLOGY STACK**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -120,95 +122,90 @@ An intelligent geospatial platform designed to monitor forests, estimate biomass
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![PostGIS](https://img.shields.io/badge/PostGIS-4169E1?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
 ![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=flat-square)
 
-</td>
-<td width="50%" valign="top">
+<br/><br/>
 
-<h3>02 / 🎮 OLIVEAL GAMING ZONE</h3>
+---
 
-**FULL STACK BOOKING PLATFORM**
+<br/>
 
-A gaming-zone booking application built to simplify gaming station reservations, slot management and booking verification.
+## 🎮 02 / OLIVEAL GAMING ZONE
 
-**CORE CAPABILITIES**
+**FULL STACK GAMING ZONE BOOKING PLATFORM**
 
-- Dynamic slot reservations.
+A gaming-zone booking application developed to simplify gaming station reservations, slot management and booking verification through an interactive web interface.
+
+<br/>
+
+**✦ KEY FEATURES**
+
+- Dynamic slot reservations and availability validation.
 - Gaming station selection.
-- Supabase authentication.
-- Google OAuth integration.
+- Supabase authentication and Google OAuth.
 - Role-based access control.
 - Razorpay payment integration.
 - QR-based booking verification.
 
-**TECHNOLOGIES**
+<br/>
+
+**⚙️ TECHNOLOGY STACK**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square)
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<br/><br/>
 
-<h3>03 / 🧵 SRI VINAYAGA TEXTILES</h3>
+---
+
+<br/>
+
+## 🧵 03 / SRI VINAYAGA TEXTILES
 
 **BUSINESS WEBSITE & CUSTOMER ENQUIRY PLATFORM**
 
 A modern business website developed to showcase textile collections, communicate brand information and provide customers with an interactive enquiry experience.
 
-**CORE CAPABILITIES**
+<br/>
+
+**✦ KEY FEATURES**
 
 - Responsive business website.
-- Interactive product and collection presentation.
+- Interactive textile collection presentation.
 - Email OTP authentication.
-- Serverless enquiry processing.
+- Serverless customer enquiry workflow.
 - Supabase Edge Functions integration.
 - Email communication through Resend API.
-- Interactive animations and transitions.
 
-**TECHNOLOGIES**
+<br/>
+
+**⚙️ TECHNOLOGY STACK**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white)
 ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
 
-</td>
-</tr>
-</table>
+<br/><br/>
+
+---
 
 <div align="center">
 
-<sub>THREE PROJECTS · THREE DIFFERENT PROBLEM SPACES · ONE ENGINEERING MINDSET</sub>
+**THREE PROJECTS · THREE PROBLEM SPACES · ONE ENGINEERING MINDSET**
 
 </div>
 
 ---
 
-# 📊 GITHUB ANALYTICS
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=varshanalpha&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=86400" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=varshanalpha&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-<br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=varshanalpha&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Most Used Languages"/>
-
-</div>
-
----
 
 # 💼 PROFESSIONAL EXPERIENCE
 
