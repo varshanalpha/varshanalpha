@@ -19,8 +19,6 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=varshanalpha&label=PROFILE+VIEWS&color=8B5CF6&style=flat-square)
-
 </div>
 
 ---
