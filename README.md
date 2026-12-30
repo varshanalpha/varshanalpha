@@ -21,10 +21,6 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=varshanalpha&label=PROFILE%20VIEWS&color=8B5CF6&style=flat-square"/>
-
-</div>
-
 ---
 
 # ✦ ABOUT ME
@@ -158,11 +154,11 @@ A gaming-zone booking application developed to simplify gaming station reservati
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge)
 
-<br/><br/><br/>
+
 
 ---
 
-<br/><br/>
+<br/>
 
 # 🧵 03 / SRI VINAYAGA TEXTILES
 
@@ -183,25 +179,10 @@ A modern business website developed to showcase textile collections, communicate
 
 <br/>
 
-## ⚙️ TECHNOLOGY STACK
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
-
-<br/><br/>
 
 ---
 
-<div align="center">
-
-### THREE PROJECTS · THREE PROBLEM SPACES · ONE ENGINEERING MINDSET
-
-</div>
 **⚙️ TECHNOLOGY STACK**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -212,18 +193,9 @@ A modern business website developed to showcase textile collections, communicate
 ![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white)
 ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
 
-<br/><br/>
+<br/>
 
 ---
-
-<div align="center">
-
-**THREE PROJECTS · THREE PROBLEM SPACES · ONE ENGINEERING MINDSET**
-
-</div>
-
----
-
 
 
 # 💼 PROFESSIONAL EXPERIENCE
