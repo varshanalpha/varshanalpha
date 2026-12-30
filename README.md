@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ANIMATED BANNER -->
-<img src="./assets/varshan-banner-16x9.gif" width="100%" alt="Varshan R - Full Stack Developer and AI ML Enthusiast"/>
+<img src="./assets/varshan-banner-16x9 copy.gif" width="100%" alt="Varshan R - Full Stack Developer and AI ML Enthusiast"/>
 
 <br/>
 
