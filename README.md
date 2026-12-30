@@ -25,11 +25,35 @@
 
 ---
 
-# ✨ ABOUT ME
+<!-- ABOUT ME -->
+<h2>✨ ABOUT ME</h2>
 
-I'm **Varshan R**, a Computer Science and Engineering undergraduate specializing in Artificial Intelligence and Machine Learning at Rathinam Technical Campus. I'm a Full Stack Developer and AI/ML enthusiast with hands-on experience in building responsive web applications, developing RESTful APIs, designing database-driven systems, and integrating modern technologies into scalable software solutions.
+<table>
+<tr>
+<td width="72%" valign="middle">
 
+<p>
+I'm <b>Varshan R</b>, a Computer Science and Engineering undergraduate specializing in Artificial Intelligence and Machine Learning at Rathinam Technical Campus. I'm a Full Stack Developer and AI/ML enthusiast with hands-on experience in building responsive web applications, developing RESTful APIs, designing database-driven systems, and integrating modern technologies into scalable software solutions.
+</p>
+
+<p>
 My technical interests span frontend and backend engineering, artificial intelligence, machine learning, and geospatial technologies. I enjoy transforming complex ideas into practical applications, exploring emerging technologies, and continuously strengthening my engineering skills through real-world projects and collaborative development.
+</p>
+
+</td>
+
+<td width="28%" align="center" valign="middle">
+
+<img src="./assets/varshan-silver-particle-transparent.gif"
+     width="260"
+     alt="Varshan - Silver Particle Portrait"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+<hr/>
 
 ---
 
